@@ -24,11 +24,11 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       i18next:
-        specifier: ^26.5.11
-        version: 26.5.11(typescript@6.0.3)
+        specifier: ^27.2.7
+        version: 27.2.7(typescript@6.0.3)
       react-i18next:
         specifier: ^17.1.9
-        version: 17.1.9(i18next@26.5.11(typescript@6.0.3))(react@19.2.8)(typescript@6.0.3)
+        version: 17.1.9(i18next@27.2.7(typescript@6.0.3))(react@19.2.8)(typescript@6.0.3)
       spicetify-creator:
         specifier: ^1.0.17
         version: 1.0.17(less@4.8.1(supports-color@7.2.0))(postcss@8.5.25)(sass@1.102.0)(stylus@0.64.0(supports-color@7.2.0))
@@ -783,8 +783,9 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  i18next@26.5.11:
-    resolution: {integrity: sha512-Wc0klBPKxqZ2tL2qdAnF8xvvnWgr1IMGSY2ikTiAvaFVbz7xiFARtkoU4RidBDw1SyziGROp0qxu6qnJ7l2Wug==}
+  i18next@27.2.7:
+    resolution: {integrity: sha512-q3XlM8YSo6Nmomd+MQ4JPGJGvhgHwfCRXNeFrM8l0F4TuIuoJBqhCxQrdGDHNMjObRuw5O0ReuU968ZeMVlfnw==}
+    engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
     peerDependenciesMeta:
@@ -2007,7 +2008,7 @@ snapshots:
 
   husky@9.1.7: {}
 
-  i18next@26.5.11(typescript@6.0.3):
+  i18next@27.2.7(typescript@6.0.3):
     optionalDependencies:
       typescript: 6.0.3
 
@@ -2291,11 +2292,11 @@ snapshots:
     dependencies:
       hookified: 2.2.0
 
-  react-i18next@17.1.9(i18next@26.5.11(typescript@6.0.3))(react@19.2.8)(typescript@6.0.3):
+  react-i18next@17.1.9(i18next@27.2.7(typescript@6.0.3))(react@19.2.8)(typescript@6.0.3):
     dependencies:
       '@babel/runtime': 7.29.10
       html-parse-stringify: 4.0.1
-      i18next: 26.5.11(typescript@6.0.3)
+      i18next: 27.2.7(typescript@6.0.3)
       react: 19.2.8
       use-sync-external-store: 1.7.0(react@19.2.8)
     optionalDependencies:
